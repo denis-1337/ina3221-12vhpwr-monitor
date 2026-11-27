@@ -1,0 +1,28 @@
+INA3221 12VHPWR / 12V-2x6 Phase Monitor
+Copyright 2026 denis-1337
+
+This product includes software developed by third parties. Their licenses and
+copyright notices are reproduced in the corresponding files in this repository
+and in the files installed by PlatformIO.
+
+* INA3221_RT (vendored in INA3221_RT/, version 0.4.1)
+  Copyright (c) 2024-2025 Rob Tillaart
+  License: MIT (see INA3221_RT/LICENSE)
+  Source: https://github.com/RobTillaart/INA3221_RT
+
+* Adafruit SSD1306 (PlatformIO dependency, Adafruit Industries)
+  License: BSD 3-Clause (see license.txt in the installed library)
+  Source: https://github.com/adafruit/Adafruit_SSD1306
+
+* Adafruit GFX Library (PlatformIO dependency, Adafruit Industries)
+  License: BSD 3-Clause (see license.txt in the installed library)
+  Source: https://github.com/adafruit/Adafruit-GFX-Library
+
+* Adafruit BusIO (PlatformIO dependency, Adafruit Industries)
+  License: MIT (see LICENSE in the installed library)
+  Source: https://github.com/adafruit/Adafruit_BusIO
+
+* Arduino AVR core and Wire library (PlatformIO framework package)
+  These framework components keep their own licenses; see the installed
+  `framework-arduino-avr` package for details.
+  Source: https://github.com/arduino/ArduinoCore-avr
